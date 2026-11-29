@@ -4,6 +4,8 @@ Trabalho Prático — Segurança de Sistemas (Escola Politécnica / PUCRS)
 
 ## Integrantes
 
+Grupo T310.G11 · Professor: Edson Ifarraguirre Moreno
+
 - Arthur Santos
 - Felipe Bento Bisotto
 - Gabriel Moura
