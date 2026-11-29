@@ -16,6 +16,7 @@ Grupo T310.G11 · Professor: Edson Ifarraguirre Moreno
 ## Links
 
 - Vídeo: https://www.youtube.com/watch?v=PIuIlv87BRg
+- Relatório: [docs/relatorio.pdf](docs/relatorio.pdf)
 - Repositório: https://github.com/FelipeBisotto/assinatura-digital-rsa
 
 ---
@@ -89,6 +90,8 @@ assinatura-digital-rsa/
 ├── assinatura.py        # implementação e demonstração
 ├── test_assinatura.py   # testes automatizados (unittest)
 ├── requirements.txt     # dependência: cryptography
+├── docs/
+│   └── relatorio.pdf    # relatório do trabalho
 └── README.md
 ```
 
