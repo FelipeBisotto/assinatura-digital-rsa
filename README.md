@@ -4,10 +4,10 @@ Trabalho Prático — Segurança de Sistemas (Escola Politécnica / PUCRS)
 
 ## Integrantes
 
-- NOME DO INTEGRANTE 1
-- NOME DO INTEGRANTE 2
-- NOME DO INTEGRANTE 3
-- NOME DO INTEGRANTE 4
+- Arthur Santos
+- Felipe Bento Bisotto
+- Gabriel Moura
+- Lucas de Fraga
 
 ## Links
 
